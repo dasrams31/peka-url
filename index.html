@@ -178,16 +178,37 @@
   .premibot-fab.hidden{opacity:0;visibility:hidden;pointer-events:none}
   .premibot-fab svg{width:26px;height:26px;fill:var(--yellow)}
   .premibot-fab:active{transform:translate(2px,2px)}
+
+  /* ---------- anime hero, card 2027 layout ---------- */
+  .hero{position:relative;display:grid;grid-template-columns:1.55fr 1fr;align-items:end;
+    min-height:340px;margin:0 -18px 30px;padding:34px 18px 0;overflow:hidden}
+  .hero::before{content:"";position:absolute;right:-140px;bottom:-180px;width:400px;height:400px;
+    background:#fff7e0;border-radius:50%}
+  .hero-text{position:relative;z-index:2;padding-bottom:34px}
+  .hero .avatar{width:44px;height:44px;margin:0 0 14px;border-radius:12px;box-shadow:3px 3px 0 rgba(17,17,17,.9)}
+  .hero h1{font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:.98;text-transform:uppercase}
+  .hero h1 .orange{color:#e85d00}
+  .hero .handle{font-size:14px;font-weight:800;margin-top:10px}
+  .hero .tagline{font-size:15px;font-weight:600;line-height:1.55;margin:8px 0 0;max-width:300px}
+  .hero-char{position:relative;z-index:1;align-self:end;line-height:0}
+  .hero-char img{width:118%;max-width:300px;display:block;margin-left:auto}
+  .spark{position:absolute;color:#e85d00;font-weight:800;z-index:1}
+  @media(max-width:480px){.hero{min-height:300px}.hero h1{font-size:42px}.hero-char img{max-width:230px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <header class="profile">
-    <div class="avatar"><img src="avatar.png" alt="Logo Peka AI"></div>
-    <h1>Peka AI</h1>
-    <div class="handle">@peka.ai.id</div>
-    <p class="tagline">Informasi AI terbaru tiap hari: berita, prompt siap pakai, spill repo, dan info bansos digital.</p>
+  <header class="hero">
+    <span class="spark" style="top:18px;left:46%">&#10022;</span>
+    <span class="spark" style="top:64px;right:38%;font-size:20px">&#10022;</span>
+    <div class="hero-text">
+      <div class="avatar"><img src="avatar.png" alt="Logo Peka AI"></div>
+      <h1>Semua<br>Link<br><span class="orange">Peka AI</span></h1>
+      <div class="handle">@peka.ai.id</div>
+      <p class="tagline">Informasi AI terbaru tiap hari: berita, prompt siap pakai, spill repo, dan info bansos digital.</p>
+    </div>
+    <div class="hero-char"><img src="character-hug-v2.png?v=20261231b" alt="Karakter anime Peka AI"></div>
   </header>
 
   <section class="section">
